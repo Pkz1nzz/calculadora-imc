@@ -16,21 +16,19 @@ form.addEventListener("submit", function (event) {
     let altura = Number(alturaInput.value.replace(",", "."));
 
     if (peso > 0 && peso <= 635) {
-    erroPeso.textContent = "";
     } else {
-    erroPeso.textContent = "Informe um peso válido.";
-    return;
+        erroPeso.textContent = "Informe um peso válido.";
+        return;
     }
 
     if (altura >= 54.6) {
-    altura = altura / 100;
+        altura = altura / 100;
     }
 
     if (altura >= 0.546 && altura <= 2.73) {
-    erroAltura.textContent = "";
     } else {
-    erroAltura.textContent = "Informe uma altura válida.";
-    return;
+        erroAltura.textContent = "Informe uma altura válida.";
+        return;
     }
 
     let imc = peso / (altura * altura);
