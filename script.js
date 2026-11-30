@@ -22,7 +22,7 @@ form.addEventListener("submit", function (event) {
         return;
     }
 
-    if (altura > 0) {
+    if (altura > 0 && peso <= 635) {
         erroAltura.textContent = "";
     } else {
         erroAltura.textContent = "Informe uma altura válida.";
